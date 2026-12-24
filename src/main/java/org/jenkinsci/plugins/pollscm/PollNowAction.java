@@ -99,7 +99,7 @@ public class PollNowAction implements Action {
         } else {
             throw new IllegalStateException("Trigger is null");
         }
-        rsp.sendRedirect(".");
+        rsp.sendRedirect("../");
     }
 
     @Extension
